@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body text="white" background="https://images.pexels.com/photos/998641/pexels-photo-998641.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+    <div>
+        <table>
+            <form action="" method="">
+                <h1 align="center"><big> Please tell us your feedback </big></h1><br><br><br>
+                <tr class="table">
+                    <td>
+                        <label>
+                            How would you rate your overall experience?
+                            <br><input type="radio" name="rate" value="bad">Bad
+                            <input type="radio" name="rate" value="average">Average
+                            <input type="radio" name="rate" value="bad">Good <br><br>
+                    </label>
+                    </td> 
+                </tr>
+
+                <tr>
+                    <td>
+                        <label>
+                            Full Name
+                            <input type="text" name="fullname"><br><br>
+                        </label>
+                    </td>
+               <td>
+                        <label>
+                            Age
+                            <input type="number" name="age"><br><br>
+                        </label>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>
+                        <label>
+                            Phone
+                            <input type="number" name="number">
+                        </label>
+                    </td>
+                    
+                        <td>
+                            <label>
+                                Email
+                                <input type="email" name="email"><br><br>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>
+                             Tell us more 
+                             <textarea></textarea><br><br>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr class="submit"  >
+                        <td>
+                            <label>
+                                <input type="submit">
+                            </label>
+                        </td>
+                    </tr>
+
+            </form>
+        </table>
+    </div>
+    <a href="homepage.html"><button class="button">Back</button></a>
+</body>
+</html>
+
+<style>
+html,body{
+            font-size: x-large;
+            align-items: center;
+        }
+input[type="submit"]{
+    border-radius: 50px;
+    color: white;
+background-color: grey;
+font-size: x-large;
+border: white;
+border-style: solid;
+margin-top: 80px;
+height: 60px;
+width: 150px;
+}
+.submit:hover{
+    background-color: black;
+transition: background-color 0.6s;
+
+}
+
+td{
+    text-align: center;
+}
+.button{
+ color: white;
+background-color: grey;
+font-size: x-large;
+border: white;
+border-radius: 30px;
+border-style: solid;
+margin-top: 80px;
+height: 60px;
+width: 150px;   
+}
+.button:hover {
+background-color: black;
+transition: background-color 0.6s;
+}
+.table{
+    font-size: xx-large;
+    
+}
+</style>
